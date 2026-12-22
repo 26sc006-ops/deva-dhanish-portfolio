@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0%" stop-color="#12234a"/>
+      <stop offset="100%" stop-color="#081022"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#glow)"/>
+  <g opacity="0.14" stroke="#2f7bff" stroke-width="1">
+    <path d="M0 90h640M0 180h640M0 270h640M128 0v360M256 0v360M384 0v360M512 0v360"/>
+  </g>
+  <g transform="translate(320,160)">
+    <path d="M0 -70 L20 -22 L68 -22 L30 8 L48 58 L0 28 L-48 58 L-30 8 L-68 -22 L-20 -22 Z" fill="#ffd76a" opacity="0.9" transform="scale(1.35)"/>
+  </g>
+  <g fill="#5c9dff" opacity="0.7">
+    <circle cx="120" cy="80" r="5"/>
+    <circle cx="520" cy="70" r="6"/>
+    <circle cx="560" cy="200" r="4"/>
+    <circle cx="90" cy="230" r="5"/>
+  </g>
+  <text x="320" y="290" text-anchor="middle" font-family="monospace" font-size="16" fill="#5c9dff" font-weight="600">E-SUMMIT '26 · TECHKATHON 2K26</text>
+  <text x="320" y="318" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#64748b">Event Image Placeholder</text>
+</svg>

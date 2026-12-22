@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#081022"/>
+      <stop offset="100%" stop-color="#12234a"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd76a"/>
+      <stop offset="100%" stop-color="#2f7bff"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="540" cy="70" r="28" fill="#ffd76a" opacity="0.9"/>
+  <g stroke="#2f7bff" stroke-width="5" opacity="0.9">
+    <line x1="120" y1="90" x2="120" y2="280"/>
+    <line x1="320" y1="70" x2="320" y2="280"/>
+    <line x1="520" y1="90" x2="520" y2="280"/>
+  </g>
+  <g stroke="#1a2c5b" stroke-width="3">
+    <line x1="0" y1="280" x2="640" y2="280"/>
+  </g>
+  <path d="M70 300 L160 340 L280 320 L420 345 L570 325 L640 340 L640 360 L0 360 L0 310 Z" fill="#050a18"/>
+  <g>
+    <circle cx="320" cy="55" r="10" fill="url(#glow)"/>
+    <path d="M320 62 L300 95 L340 95 Z" fill="#ffd76a" opacity="0.35"/>
+  </g>
+  <circle cx="120" cy="285" r="7" fill="#2f7bff" opacity="0.8"/>
+  <circle cx="520" cy="285" r="7" fill="#2f7bff" opacity="0.8"/>
+  <rect x="250" y="300" width="140" height="24" rx="6" fill="#0c1830" stroke="#2f7bff" stroke-width="2"/>
+  <text x="320" y="317" text-anchor="middle" font-family="monospace" font-size="12" fill="#5c9dff">LDR SENSOR</text>
+  <text x="320" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#64748b">Automatic Street Light · Project Image Placeholder</text>
+</svg>
