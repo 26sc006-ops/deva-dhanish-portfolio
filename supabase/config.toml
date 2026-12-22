@@ -1,0 +1,4 @@
+project_id = "deva-portfolio"
+
+[functions.contact]
+verify_jwt = false
